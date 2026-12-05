@@ -50,7 +50,8 @@ minversion = "7.0"
 addopts = "-ra -v"
 testpaths = ["tests"]
 pythonpath = ["."]
-norecursedirs = [".git", ".pytest_cache", ".venv", "venv", "build", "dist", "_after-care"]
+# A custom list replaces the pytest defaults.
+norecursedirs = ["*.egg", ".*", "_darcs", "build", "CVS", "dist", "node_modules", "venv", "{arch}", "_after-care"]
 
 [tool.ruff]
 target-version = "py310"
