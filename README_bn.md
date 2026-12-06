@@ -281,11 +281,11 @@ Rinnsal ellmos অবকাঠামো পরিবারের অংশ:
 
 | প্রকল্প | ভূমিকা |
 |---|---|
-| [USMC](https://github.com/ellmos-ai/usmc) | যৌথ SQLite মেমরির মূল উপাদান -- যে স্তর থেকে Rinnsal-এর মেমরি মডিউলটি এসেছে |
-| [TaskMaster (`taskplan`)](https://github.com/ellmos-ai/task-master) | Rinnsal থেকে বের করা কাজের ব্যবস্থা; এটি ইনস্টল করলে একই ডেটাবেসের ওপর পরবর্তী কাজের ডিটারমিনিস্টিক নির্বাচন পাওয়া যায় |
+| [USMC](https://github.com/open201miles/usmc) | যৌথ SQLite মেমরির মূল উপাদান -- যে স্তর থেকে Rinnsal-এর মেমরি মডিউলটি এসেছে |
+| [TaskMaster (`taskplan`)](https://github.com/open201miles/task-master) | Rinnsal থেকে বের করা কাজের ব্যবস্থা; এটি ইনস্টল করলে একই ডেটাবেসের ওপর পরবর্তী কাজের ডিটারমিনিস্টিক নির্বাচন পাওয়া যায় |
 | **Rinnsal** | মেমরি + কাজ + কানেক্টর + সংক্ষিপ্ত চেইন স্বয়ংক্রিয়করণ |
-| [COMA](https://github.com/ellmos-ai/coma) | স্থানীয় ফাইল-ভিত্তিক কাজ সমন্বয় এবং এজেন্ট প্রক্রিয়া শুরু/অবস্থার ব্যবস্থা; এটি Rinnsal-এর SQLite কাজের অগ্রাধিকার, মালিকানা ও পরবর্তী কাজ নির্বাচনের পরিপূরক |
-| [MarbleRun / llmauto](https://github.com/ellmos-ai/MarbleRun) | স্বায়ত্তশাসিত চেইন চালানোর জন্য নিবেদিত রানার -- Rinnsal-এর স্বয়ংক্রিয়করণ মডিউল এটি থেকে এসেছে |
+| [COMA](https://github.com/open201miles/coma) | স্থানীয় ফাইল-ভিত্তিক কাজ সমন্বয় এবং এজেন্ট প্রক্রিয়া শুরু/অবস্থার ব্যবস্থা; এটি Rinnsal-এর SQLite কাজের অগ্রাধিকার, মালিকানা ও পরবর্তী কাজ নির্বাচনের পরিপূরক |
+| [MarbleRun / llmauto](https://github.com/open201miles/marblerun) | স্বায়ত্তশাসিত চেইন চালানোর জন্য নিবেদিত রানার -- Rinnsal-এর স্বয়ংক্রিয়করণ মডিউল এটি থেকে এসেছে |
 | [BACH](https://github.com/ellmos-ai/bach) | LLM এজেন্টের জন্য পূর্ণাঙ্গ টেক্সট-ভিত্তিক অপারেটিং সিস্টেম -- Rinnsal সেখান থেকে বের করা হয়েছে |
 
 Rinnsal পূর্ণাঙ্গ সহকারী পণ্যের চেয়ে অন্য অ্যাপে সংযোজনযোগ্য অবকাঠামো স্তরের কাছাকাছি। তুলনার জন্য, [OpenClaw](https://github.com/openclaw/openclaw)-এর সঙ্গে পার্থক্যটি হলো:

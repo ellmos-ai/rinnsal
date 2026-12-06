@@ -281,11 +281,11 @@ Rinnsal ellmos अवसंरचना परिवार का हिस्�
 
 | परियोजना | भूमिका |
 |---|---|
-| [USMC](https://github.com/ellmos-ai/usmc) | साझा SQLite मेमोरी का मूल घटक -- वह परत जिससे Rinnsal का मेमोरी मॉड्यूल विकसित हुआ |
-| [TaskMaster (`taskplan`)](https://github.com/ellmos-ai/task-master) | Rinnsal से निकाली गई कार्य प्रणाली; इसे इंस्टॉल करने से वही डेटाबेस उपयोग करते हुए अगले कार्य का डिटर्मिनिस्टिक चयन मिलता है |
+| [USMC](https://github.com/open201miles/usmc) | साझा SQLite मेमोरी का मूल घटक -- वह परत जिससे Rinnsal का मेमोरी मॉड्यूल विकसित हुआ |
+| [TaskMaster (`taskplan`)](https://github.com/open201miles/task-master) | Rinnsal से निकाली गई कार्य प्रणाली; इसे इंस्टॉल करने से वही डेटाबेस उपयोग करते हुए अगले कार्य का डिटर्मिनिस्टिक चयन मिलता है |
 | **Rinnsal** | मेमोरी + कार्य + कनेक्टर + संक्षिप्त श्रृंखला स्वचालन |
-| [COMA](https://github.com/ellmos-ai/coma) | स्थानीय फ़ाइल-आधारित कार्य समन्वय और एजेंट प्रक्रियाओं का प्रारंभ/स्थिति; यह Rinnsal की SQLite कार्य-प्राथमिकताओं, स्वामित्व और अगला कार्य चुनने की सुविधा का पूरक है |
-| [MarbleRun / llmauto](https://github.com/ellmos-ai/MarbleRun) | समर्पित स्वायत्त श्रृंखला रनर -- Rinnsal का स्वचालन मॉड्यूल इसी से निकला है |
+| [COMA](https://github.com/open201miles/coma) | स्थानीय फ़ाइल-आधारित कार्य समन्वय और एजेंट प्रक्रियाओं का प्रारंभ/स्थिति; यह Rinnsal की SQLite कार्य-प्राथमिकताओं, स्वामित्व और अगला कार्य चुनने की सुविधा का पूरक है |
+| [MarbleRun / llmauto](https://github.com/open201miles/marblerun) | समर्पित स्वायत्त श्रृंखला रनर -- Rinnsal का स्वचालन मॉड्यूल इसी से निकला है |
 | [BACH](https://github.com/ellmos-ai/bach) | LLM एजेंटों के लिए पूर्ण, टेक्स्ट-आधारित ऑपरेटिंग सिस्टम -- Rinnsal इसी से निकाला गया है |
 
 Rinnsal पूर्ण सहायक उत्पाद की तुलना में किसी दूसरे ऐप में जोड़ी जा सकने वाली अवसंरचना परत के अधिक निकट है। संदर्भ के लिए, [OpenClaw](https://github.com/openclaw/openclaw) से इसका अंतर यह है:

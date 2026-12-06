@@ -281,11 +281,11 @@ Rinnsal は ellmos インフラストラクチャファミリーに属します:
 
 | プロジェクト | 役割 |
 |---|---|
-| [USMC](https://github.com/ellmos-ai/usmc) | 共有 SQLite メモリの基本要素 -- Rinnsal のメモリモジュールの出発点となったレイヤー |
-| [TaskMaster (`taskplan`)](https://github.com/ellmos-ai/task-master) | Rinnsal から切り出されたタスクシステム。同じデータベース上で決定的な次タスク選択を行うには、これをインストールします |
+| [USMC](https://github.com/open201miles/usmc) | 共有 SQLite メモリの基本要素 -- Rinnsal のメモリモジュールの出発点となったレイヤー |
+| [TaskMaster (`taskplan`)](https://github.com/open201miles/task-master) | Rinnsal から切り出されたタスクシステム。同じデータベース上で決定的な次タスク選択を行うには、これをインストールします |
 | **Rinnsal** | メモリ + タスク + コネクター + コンパクトなチェーン自動化 |
-| [COMA](https://github.com/ellmos-ai/coma) | ローカルファイルベースのジョブ調整、およびエージェントプロセスの起動／状態管理。Rinnsal の SQLite タスク優先度、担当者、次タスク選択を補完 |
-| [MarbleRun / llmauto](https://github.com/ellmos-ai/MarbleRun) | 自律エージェントの専用チェーンランナー -- Rinnsal の自動化モジュールはこれを基にしています |
+| [COMA](https://github.com/open201miles/coma) | ローカルファイルベースのジョブ調整、およびエージェントプロセスの起動／状態管理。Rinnsal の SQLite タスク優先度、担当者、次タスク選択を補完 |
+| [MarbleRun / llmauto](https://github.com/open201miles/marblerun) | 自律エージェントの専用チェーンランナー -- Rinnsal の自動化モジュールはこれを基にしています |
 | [BACH](https://github.com/ellmos-ai/bach) | LLM エージェント向けの完全なテキストベース OS -- Rinnsal はここから切り出されました |
 
 Rinnsal は、完全なアシスタント製品というより、組み込み可能なインフラストラクチャレイヤーに近いものです。位置づけを示すため、[OpenClaw](https://github.com/openclaw/openclaw) との違いを以下に示します:

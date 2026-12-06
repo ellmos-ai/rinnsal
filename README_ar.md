@@ -281,11 +281,11 @@ Event Bus:             Decoupling layer between components
 
 | المشروع | الدور |
 |---|---|
-| [USMC](https://github.com/ellmos-ai/usmc) | مكوّن أساسي لذاكرة SQLite مشتركة -- الطبقة التي نشأت منها وحدة الذاكرة في Rinnsal |
-| [TaskMaster (`taskplan`)](https://github.com/ellmos-ai/task-master) | نظام المهام المستخرج من Rinnsal؛ ثبّته لتحصل، باستخدام قاعدة البيانات نفسها، على اختيار حتمي للمهمة التالية |
+| [USMC](https://github.com/open201miles/usmc) | مكوّن أساسي لذاكرة SQLite مشتركة -- الطبقة التي نشأت منها وحدة الذاكرة في Rinnsal |
+| [TaskMaster (`taskplan`)](https://github.com/open201miles/task-master) | نظام المهام المستخرج من Rinnsal؛ ثبّته لتحصل، باستخدام قاعدة البيانات نفسها، على اختيار حتمي للمهمة التالية |
 | **Rinnsal** | ذاكرة + مهام + موصلات + أتمتة سلاسل مدمجة |
-| [COMA](https://github.com/ellmos-ai/coma) | تنسيق محلي للمهام قائم على الملفات وبدء عمليات الوكلاء ومعرفة حالتها، مكمّلًا أولويات مهام SQLite في Rinnsal وملكيّتها واختيار المهمة التالية |
-| [MarbleRun / llmauto](https://github.com/ellmos-ai/MarbleRun) | مشغّل مخصص لسلاسل مستقلة -- وحدة الأتمتة في Rinnsal مشتقة منه |
+| [COMA](https://github.com/open201miles/coma) | تنسيق محلي للمهام قائم على الملفات وبدء عمليات الوكلاء ومعرفة حالتها، مكمّلًا أولويات مهام SQLite في Rinnsal وملكيّتها واختيار المهمة التالية |
+| [MarbleRun / llmauto](https://github.com/open201miles/marblerun) | مشغّل مخصص لسلاسل مستقلة -- وحدة الأتمتة في Rinnsal مشتقة منه |
 | [BACH](https://github.com/ellmos-ai/bach) | نظام تشغيل نصي كامل لوكلاء LLM -- استُخرج Rinnsal منه |
 
 Rinnsal أقرب إلى طبقة بنية تحتية قابلة للتضمين منه إلى منتج مساعد كامل. وللتوضيح، إليك الفرق بينه وبين [OpenClaw](https://github.com/openclaw/openclaw):

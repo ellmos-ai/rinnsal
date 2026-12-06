@@ -280,11 +280,11 @@ Rinnsal 属于 ellmos 基础设施家族：
 
 | 项目 | 角色 |
 |---|---|
-| [USMC](https://github.com/ellmos-ai/usmc) | 共享 SQLite 记忆原语——Rinnsal 的记忆模块由此发展而来 |
-| [TaskMaster（`taskplan`）](https://github.com/ellmos-ai/task-master) | 从 Rinnsal 拆分出的任务系统；安装后可在同一数据库上进行确定性的下一任务选择 |
+| [USMC](https://github.com/open201miles/usmc) | 共享 SQLite 记忆原语——Rinnsal 的记忆模块由此发展而来 |
+| [TaskMaster（`taskplan`）](https://github.com/open201miles/task-master) | 从 Rinnsal 拆分出的任务系统；安装后可在同一数据库上进行确定性的下一任务选择 |
 | **Rinnsal** | 记忆 + 任务 + 连接器 + 精简的链式自动化 |
-| [COMA](https://github.com/ellmos-ai/coma) | 基于本地文件的任务协调，以及智能体进程的启动/状态管理；补充 Rinnsal 中基于 SQLite 的任务优先级、负责人和下一任务选择 |
-| [MarbleRun / llmauto](https://github.com/ellmos-ai/MarbleRun) | 专用的自主链运行器；Rinnsal 的自动化模块源自它 |
+| [COMA](https://github.com/open201miles/coma) | 基于本地文件的任务协调，以及智能体进程的启动/状态管理；补充 Rinnsal 中基于 SQLite 的任务优先级、负责人和下一任务选择 |
+| [MarbleRun / llmauto](https://github.com/open201miles/marblerun) | 专用的自主链运行器；Rinnsal 的自动化模块源自它 |
 | [BACH](https://github.com/ellmos-ai/bach) | 面向 LLM 智能体的完整文本式操作系统；Rinnsal 从中拆分而来 |
 
 与完整的助手产品相比，Rinnsal 更接近可嵌入的基础设施层。作为参考，下面列出它与 [OpenClaw](https://github.com/openclaw/openclaw) 的差异：

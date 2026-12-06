@@ -292,11 +292,11 @@ Rinnsal forma parte de la familia de infraestructura de ellmos:
 
 | Proyecto | Función |
 |---|---|
-| [USMC](https://github.com/ellmos-ai/usmc) | Primitiva de memoria SQLite compartida: la base de la que surgió el módulo de memoria de Rinnsal |
-| [TaskMaster (`taskplan`)](https://github.com/ellmos-ai/task-master) | Sistema de tareas extraído de Rinnsal; instálalo para obtener selección determinista de la siguiente tarea sobre la misma base de datos |
+| [USMC](https://github.com/open201miles/usmc) | Primitiva de memoria SQLite compartida: la base de la que surgió el módulo de memoria de Rinnsal |
+| [TaskMaster (`taskplan`)](https://github.com/open201miles/task-master) | Sistema de tareas extraído de Rinnsal; instálalo para obtener selección determinista de la siguiente tarea sobre la misma base de datos |
 | **Rinnsal** | Memoria + tareas + conectores + automatización compacta de cadenas |
-| [COMA](https://github.com/ellmos-ai/coma) | Coordinación de trabajos basada en archivos locales e inicio y estado de procesos de agentes; complementa las prioridades, responsables y selección de la siguiente tarea de Rinnsal basadas en SQLite |
-| [MarbleRun / llmauto](https://github.com/ellmos-ai/MarbleRun) | Ejecutor dedicado de cadenas autónomas; el módulo de automatización de Rinnsal deriva de él |
+| [COMA](https://github.com/open201miles/coma) | Coordinación de trabajos basada en archivos locales e inicio y estado de procesos de agentes; complementa las prioridades, responsables y selección de la siguiente tarea de Rinnsal basadas en SQLite |
+| [MarbleRun / llmauto](https://github.com/open201miles/marblerun) | Ejecutor dedicado de cadenas autónomas; el módulo de automatización de Rinnsal deriva de él |
 | [BACH](https://github.com/ellmos-ai/bach) | Sistema operativo completo, basado en texto, para agentes LLM; Rinnsal se extrajo de él |
 
 Rinnsal se acerca más a una capa de infraestructura integrable que a un producto de asistente completo. Para orientarte, aquí tienes las diferencias con [OpenClaw](https://github.com/openclaw/openclaw):
