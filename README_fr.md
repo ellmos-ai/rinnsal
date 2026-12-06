@@ -281,11 +281,11 @@ Rinnsal fait partie de la famille d’infrastructure ellmos :
 
 | Projet | Rôle |
 |---|---|
-| [USMC](https://github.com/ellmos-ai/usmc) | Primitive de mémoire SQLite partagée -- la couche dont est issu le module mémoire de Rinnsal |
-| [TaskMaster (`taskplan`)](https://github.com/ellmos-ai/task-master) | Système de tâches extrait de Rinnsal ; installez-le pour obtenir une sélection déterministe de la tâche suivante sur la même base de données |
+| [USMC](https://github.com/open201miles/usmc) | Primitive de mémoire SQLite partagée -- la couche dont est issu le module mémoire de Rinnsal |
+| [TaskMaster (`taskplan`)](https://github.com/open201miles/task-master) | Système de tâches extrait de Rinnsal ; installez-le pour obtenir une sélection déterministe de la tâche suivante sur la même base de données |
 | **Rinnsal** | Mémoire + tâches + connecteurs + automatisation compacte de chaînes |
-| [COMA](https://github.com/ellmos-ai/coma) | Coordination de tâches locale basée sur des fichiers et démarrage/statut des processus d’agents, en complément des priorités SQLite, de l’attribution et de la sélection de la tâche suivante de Rinnsal |
-| [MarbleRun / llmauto](https://github.com/ellmos-ai/MarbleRun) | Lanceur dédié de chaînes autonomes -- le module d’automatisation de Rinnsal en est dérivé |
+| [COMA](https://github.com/open201miles/coma) | Coordination de tâches locale basée sur des fichiers et démarrage/statut des processus d’agents, en complément des priorités SQLite, de l’attribution et de la sélection de la tâche suivante de Rinnsal |
+| [MarbleRun / llmauto](https://github.com/open201miles/marblerun) | Lanceur dédié de chaînes autonomes -- le module d’automatisation de Rinnsal en est dérivé |
 | [BACH](https://github.com/ellmos-ai/bach) | Système d’exploitation complet, à base de texte, pour agents LLM -- Rinnsal en est extrait |
 
 Rinnsal est davantage une couche d’infrastructure intégrable qu’un produit d’assistant complet. Pour vous situer, voici la différence avec [OpenClaw](https://github.com/openclaw/openclaw) :
