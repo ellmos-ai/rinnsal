@@ -9,7 +9,6 @@ These are the available README documentation languages. CLI translation coverage
 > The trickle — lightweight, local-first LLM agent infrastructure by [ellmos-ai](https://github.com/ellmos-ai).
 
 [![CI Matrix & Hygiene](https://github.com/ellmos-ai/rinnsal/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/ellmos-ai/rinnsal/actions/workflows/tests.yml)
-[![Pytest 125 passed](https://img.shields.io/badge/Pytest-125%20passed-success)](tests/)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue)](pyproject.toml)
 [![Dependencies: 0 (stdlib only)](https://img.shields.io/badge/Dependencies-0%20(stdlib%20only)-blue)](#features)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
@@ -83,7 +82,6 @@ sequenceDiagram
     Agent->>Conn: send_message(channel="dev", "Task #42 completed")
     Conn-->>Agent: delivery receipt (OK)
 ```
-
 
 ## Features
 
@@ -275,25 +273,12 @@ Rinnsal belongs to the ellmos infrastructure family:
 
 | Project | Role |
 |---|---|
-| [USMC](https://github.com/ellmos-ai/usmc) | Shared SQLite memory primitive -- the layer Rinnsal's memory module grew out of |
-| [TaskMaster (`taskplan`)](https://github.com/ellmos-ai/task-master) | The task system extracted from Rinnsal; install it to get deterministic next-task selection on top of the same database |
+| [USMC](https://github.com/open201miles/usmc) | Shared SQLite memory primitive -- the layer Rinnsal's memory module grew out of |
+| [TaskMaster (`taskplan`)](https://github.com/open201miles/task-master) | The task system extracted from Rinnsal; install it to get deterministic next-task selection on top of the same database |
 | **Rinnsal** | Memory + tasks + connectors + compact chain automation |
-| [COMA](https://github.com/ellmos-ai/coma) | Local file-based job coordination and agent-process startup/status, complementing Rinnsal's SQLite task priorities, ownership, and next-task selection |
-| [MarbleRun / llmauto](https://github.com/ellmos-ai/MarbleRun) | Dedicated autonomous chain runner -- Rinnsal's automation module derives from it |
+| [COMA](https://github.com/open201miles/coma) | Local file-based job coordination and agent-process startup/status, complementing Rinnsal's SQLite task priorities, ownership, and next-task selection |
+| [MarbleRun / llmauto](https://github.com/open201miles/marblerun) | Dedicated autonomous chain runner -- Rinnsal's automation module derives from it |
 | [BACH](https://github.com/ellmos-ai/bach) | Full text-based operating system for LLM agents -- Rinnsal was extracted from it |
-
-Rinnsal is closer to an embeddable infrastructure layer than a full assistant product. For orientation, here is the difference to [OpenClaw](https://github.com/openclaw/openclaw):
-
-| | **Rinnsal** | **OpenClaw** |
-|---|---|---|
-| **Focus** | Minimal infrastructure layer: memory, connectors, automation | Full AI assistant: messengers, native apps, voice, skill marketplace |
-| **Philosophy** | Provide building blocks, let the LLM handle the rest | All-in-one ecosystem with community-driven extensions |
-| **Memory** | Structured SQLite (facts, lessons, working memory, sessions) | Session/workspace-oriented assistant context |
-| **Connectors** | Telegram, Discord, Home Assistant (same abstraction pattern, growing) | Broad platform coverage |
-| **Dependencies** | Zero: pure Python stdlib | Node.js and npm ecosystem |
-| **License** | MIT | MIT |
-
-**In short:** Rinnsal and OpenClaw share the connector gateway pattern, but take opposite approaches to complexity. Rinnsal stays minimal with zero dependencies and structured memory; OpenClaw is a large assistant ecosystem.
 
 ## Search Phrases
 

@@ -10,7 +10,6 @@
 > 涓流——由 [ellmos-ai](https://github.com/ellmos-ai) 提供的轻量级、本地优先 LLM 智能体基础设施。
 
 [![CI 矩阵与质量检查](https://github.com/ellmos-ai/rinnsal/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/ellmos-ai/rinnsal/actions/workflows/tests.yml)
-[![Pytest：125 项测试通过](https://img.shields.io/badge/Pytest-125%20passed-success)](tests/)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue)](pyproject.toml)
 [![依赖项：0（仅标准库）](https://img.shields.io/badge/Dependencies-0%20(stdlib%20only)-blue)](#features)
 [![许可证：MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
@@ -86,7 +85,6 @@ sequenceDiagram
     Agent->>Conn: send_message(channel="dev", "Task #42 completed")
     Conn-->>Agent: delivery receipt (OK)
 ```
-
 
 <a id="features"></a>
 ## 功能
@@ -280,25 +278,12 @@ Rinnsal 属于 ellmos 基础设施家族：
 
 | 项目 | 角色 |
 |---|---|
-| [USMC](https://github.com/ellmos-ai/usmc) | 共享 SQLite 记忆原语——Rinnsal 的记忆模块由此发展而来 |
-| [TaskMaster（`taskplan`）](https://github.com/ellmos-ai/task-master) | 从 Rinnsal 拆分出的任务系统；安装后可在同一数据库上进行确定性的下一任务选择 |
+| [USMC](https://github.com/open201miles/usmc) | 共享 SQLite 记忆原语——Rinnsal 的记忆模块由此发展而来 |
+| [TaskMaster（`taskplan`）](https://github.com/open201miles/task-master) | 从 Rinnsal 拆分出的任务系统；安装后可在同一数据库上进行确定性的下一任务选择 |
 | **Rinnsal** | 记忆 + 任务 + 连接器 + 精简的链式自动化 |
-| [COMA](https://github.com/ellmos-ai/coma) | 基于本地文件的任务协调，以及智能体进程的启动/状态管理；补充 Rinnsal 中基于 SQLite 的任务优先级、负责人和下一任务选择 |
-| [MarbleRun / llmauto](https://github.com/ellmos-ai/MarbleRun) | 专用的自主链运行器；Rinnsal 的自动化模块源自它 |
+| [COMA](https://github.com/open201miles/coma) | 基于本地文件的任务协调，以及智能体进程的启动/状态管理；补充 Rinnsal 中基于 SQLite 的任务优先级、负责人和下一任务选择 |
+| [MarbleRun / llmauto](https://github.com/open201miles/marblerun) | 专用的自主链运行器；Rinnsal 的自动化模块源自它 |
 | [BACH](https://github.com/ellmos-ai/bach) | 面向 LLM 智能体的完整文本式操作系统；Rinnsal 从中拆分而来 |
-
-与完整的助手产品相比，Rinnsal 更接近可嵌入的基础设施层。作为参考，下面列出它与 [OpenClaw](https://github.com/openclaw/openclaw) 的差异：
-
-| | **Rinnsal** | **OpenClaw** |
-|---|---|---|
-| **重点** | 精简的基础设施层：记忆、连接器和自动化 | 完整的 AI 助手：消息平台、原生应用、语音和技能市场 |
-| **理念** | 提供构建模块，其余工作交由 LLM 处理 | 由社区扩展构成的一体化生态 |
-| **记忆** | 结构化 SQLite（事实、经验、工作记忆和会话） | 面向会话/工作区的助手上下文 |
-| **连接器** | Telegram、Discord、Home Assistant（采用相同抽象模式，持续扩展） | 广泛的平台覆盖 |
-| **依赖项** | 零依赖：纯 Python 标准库 | Node.js 和 npm 生态 |
-| **许可证** | MIT | MIT |
-
-**简而言之：** Rinnsal 和 OpenClaw 都采用连接器网关模式，但对复杂度采取相反的做法。Rinnsal 保持精简、零依赖并使用结构化记忆；OpenClaw 则是大型助手生态。
 
 ## 搜索词
 

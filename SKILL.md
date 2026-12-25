@@ -91,7 +91,8 @@ rinnsal pipe "Summarize module structure"
 
 **Exit codes & verification:**
 - Exit `0`: command succeeded (use `--json` on `memory facts` and `task list` for deterministic machine readback).
-- Exit `1`: invalid arguments, unknown subcommand, traversal-rejected chain name (`validate_chain_name()`), or runtime error (`[ERROR] ...` on stderr).
+- Exit `2`: invalid CLI syntax or arguments rejected by `argparse` (message on `stderr`).
+- Exit `1`: missing command, unknown subcommand, traversal-rejected chain name (`validate_chain_name()`), or runtime error (subcommand `[FEHLER] ...` messages print to `stdout`; uncaught top-level exceptions print `[ERROR] ...` to `stderr`).
 
 ---
 

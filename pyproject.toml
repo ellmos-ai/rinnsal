@@ -55,10 +55,10 @@ include = ["rinnsal*"]
 minversion = "7.0"
 addopts = "-ra -v --strict-markers"
 xfail_strict = true
-asyncio_default_fixture_loop_scope = "function"
 testpaths = ["tests"]
 pythonpath = ["."]
-norecursedirs = [".git", ".pytest_cache", ".pytest_temp", ".pytest_tmp*", ".venv", "venv", "build", "dist", "_after-care"]
+# A custom list replaces the pytest defaults, so defaults are repeated here.
+norecursedirs = ["*.egg", ".*", "_darcs", "build", "CVS", "dist", "node_modules", "venv", "{arch}", ".git", ".pytest_cache", ".pytest_temp", ".pytest_tmp*", ".venv", "_after-care"]
 
 [tool.ruff]
 target-version = "py310"

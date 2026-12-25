@@ -9,7 +9,6 @@ Voici les langues disponibles pour la documentation README. La couverture des tr
 > Le petit ruisseau — une infrastructure légère et locale avant tout pour agents LLM, par [ellmos-ai](https://github.com/ellmos-ai).
 
 [![Matrice CI et hygiène](https://github.com/ellmos-ai/rinnsal/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/ellmos-ai/rinnsal/actions/workflows/tests.yml)
-[![Pytest : 125 réussis](https://img.shields.io/badge/Pytest-125%20passed-success)](tests/)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue)](pyproject.toml)
 [![Dépendances : 0 (bibliothèque standard uniquement)](https://img.shields.io/badge/Dependencies-0%20(stdlib%20only)-blue)](#features)
 [![Licence : MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
@@ -85,7 +84,6 @@ sequenceDiagram
     Agent->>Conn: send_message(channel="dev", "Task #42 completed")
     Conn-->>Agent: delivery receipt (OK)
 ```
-
 
 <a id="features"></a>
 ## Fonctionnalités
@@ -281,25 +279,12 @@ Rinnsal fait partie de la famille d’infrastructure ellmos :
 
 | Projet | Rôle |
 |---|---|
-| [USMC](https://github.com/ellmos-ai/usmc) | Primitive de mémoire SQLite partagée -- la couche dont est issu le module mémoire de Rinnsal |
-| [TaskMaster (`taskplan`)](https://github.com/ellmos-ai/task-master) | Système de tâches extrait de Rinnsal ; installez-le pour obtenir une sélection déterministe de la tâche suivante sur la même base de données |
+| [USMC](https://github.com/open201miles/usmc) | Primitive de mémoire SQLite partagée -- la couche dont est issu le module mémoire de Rinnsal |
+| [TaskMaster (`taskplan`)](https://github.com/open201miles/task-master) | Système de tâches extrait de Rinnsal ; installez-le pour obtenir une sélection déterministe de la tâche suivante sur la même base de données |
 | **Rinnsal** | Mémoire + tâches + connecteurs + automatisation compacte de chaînes |
-| [COMA](https://github.com/ellmos-ai/coma) | Coordination de tâches locale basée sur des fichiers et démarrage/statut des processus d’agents, en complément des priorités SQLite, de l’attribution et de la sélection de la tâche suivante de Rinnsal |
-| [MarbleRun / llmauto](https://github.com/ellmos-ai/MarbleRun) | Lanceur dédié de chaînes autonomes -- le module d’automatisation de Rinnsal en est dérivé |
+| [COMA](https://github.com/open201miles/coma) | Coordination de tâches locale basée sur des fichiers et démarrage/statut des processus d’agents, en complément des priorités SQLite, de l’attribution et de la sélection de la tâche suivante de Rinnsal |
+| [MarbleRun / llmauto](https://github.com/open201miles/marblerun) | Lanceur dédié de chaînes autonomes -- le module d’automatisation de Rinnsal en est dérivé |
 | [BACH](https://github.com/ellmos-ai/bach) | Système d’exploitation complet, à base de texte, pour agents LLM -- Rinnsal en est extrait |
-
-Rinnsal est davantage une couche d’infrastructure intégrable qu’un produit d’assistant complet. Pour vous situer, voici la différence avec [OpenClaw](https://github.com/openclaw/openclaw) :
-
-| | **Rinnsal** | **OpenClaw** |
-|---|---|---|
-| **Objectif** | Couche d’infrastructure minimale : mémoire, connecteurs, automatisation | Assistant IA complet : messageries, applications natives, voix, marché de compétences |
-| **Philosophie** | Fournir des briques de base et laisser le LLM gérer le reste | Écosystème tout-en-un avec extensions portées par la communauté |
-| **Mémoire** | SQLite structurée (faits, enseignements, mémoire de travail, sessions) | Contexte d’assistant organisé autour des sessions et de l’espace de travail |
-| **Connecteurs** | Telegram, Discord, Home Assistant (même modèle d’abstraction, couverture en expansion) | Large couverture des plateformes |
-| **Dépendances** | Aucune : bibliothèque standard Python uniquement | Écosystème Node.js et npm |
-| **Licence** | MIT | MIT |
-
-**En bref :** Rinnsal et OpenClaw partagent le modèle de passerelle de connecteurs, mais abordent la complexité de façon opposée. Rinnsal reste minimal, sans dépendance, avec une mémoire structurée ; OpenClaw est un vaste écosystème d’assistant.
 
 <a id="search-phrases"></a>
 ## Expressions de recherche

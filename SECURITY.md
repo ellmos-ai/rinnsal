@@ -25,13 +25,12 @@ Rinnsal is designed as a **local-first, zero-dependency Python stdlib** infrastr
 
 Please **do not** report security vulnerabilities through public GitHub issues.
 
-1. Use GitHub's **Private Vulnerability Reporting** ("Security" tab → "Report a vulnerability"), or
-2. Contact the maintainers privately at `security@ellmos.ai`.
+1. Contact the maintainer privately by email at `kontakt@lukas-geiger-ai.de`.
+2. GitHub Private Vulnerability Reporting is currently **disabled** for this repository (`enabled: false`), so please use the email address above.
 
-**Response SLA:**
-- Initial acknowledgment: within **48 hours**
-- Triage and severity assessment: within **5 business days**
-- Coordinated fix and disclosure once verified
+**Response timing:**
+- Initial acknowledgment and triage: **as soon as possible** (no fixed SLA is promised).
+- Coordinated fix and disclosure once verified.
 
 ---
 
@@ -58,10 +57,9 @@ Rinnsal ist als **local-first, abhängigkeitsfreie Python-Stdlib-Schicht** konzi
 
 Bitte melde Sicherheitslücken **nicht** über öffentliche GitHub-Issues.
 
-1. Nutze GitHub **Private Vulnerability Reporting** (Tab *Security* → *Report a vulnerability*), oder
-2. Kontaktiere die Maintainer vertraulich unter `security@ellmos.ai`.
+1. Kontaktiere den Maintainer vertraulich per E-Mail unter `kontakt@lukas-geiger-ai.de`.
+2. GitHub **Private Vulnerability Reporting** ist für dieses Repository derzeit **deaktiviert** (`enabled: false`); nutze daher bitte die genannte E-Mail-Adresse.
 
-**Reaktionszeiten (SLA):**
-- Erste Rückmeldung: innerhalb von **48 Stunden**
-- Triage und Bewertung: innerhalb von **5 Werktagen**
-- Koordinierte Behebung und Veröffentlichung nach Verifikation
+**Reaktionszeit:**
+- Erste Rückmeldung und Triage: **so schnell wie möglich** (keine verbindliche SLA-Frist).
+- Koordinierte Behebung und Veröffentlichung nach Verifikation.

@@ -40,7 +40,7 @@ This Code of Conduct applies within all project spaces, and also applies when an
 
 ### Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the project maintainers at `security@ellmos.ai`. All complaints will be reviewed and investigated promptly and fairly.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported privately to the project maintainer at `kontakt@lukas-geiger-ai.de` (separate from security advisories; please do not post personal or sensitive reports in public GitHub issues). All complaints will be reviewed and handled fairly and as soon as possible.
 
 ### Attribution
 
@@ -86,7 +86,7 @@ Dieser Verhaltenskodex gilt in allen Projekträumen sowie dann, wenn eine Person
 
 ### Meldung von Verstößen
 
-Vorfälle können vertraulich an die Projektbetreuer unter `security@ellmos.ai` gemeldet werden. Alle Hinweise werden zeitnah und fair geprüft.
+Vorfälle können vertraulich per E-Mail an den Projektbetreuer unter `kontakt@lukas-geiger-ai.de` gemeldet werden (getrennt von Sicherheitsmeldungen; bitte keine personenbezogenen oder sensiblen Meldungen in öffentlichen GitHub-Issues posten). Alle Hinweise werden fair und so schnell wie möglich geprüft.
 
 ### Herkunft
 

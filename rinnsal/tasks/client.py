@@ -4,7 +4,7 @@ TaskClient -- Seam ueber das kanonische taskplan-Modul
 ========================================================
 
 Das Task-System wurde 2026-07-11 als eigenstaendiges Paket **taskplan**
-extrahiert (Repository: https://github.com/ellmos-ai/task-master).
+extrahiert (Repository: https://github.com/open201miles/task-master).
 Kanonische Weiterentwicklung passiert DORT.
 
 Dieses Modul ist nur noch die Weiche:

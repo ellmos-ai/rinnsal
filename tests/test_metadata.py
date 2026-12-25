@@ -199,9 +199,10 @@ class TestMetadataContract(unittest.TestCase):
         self.assertIn("--strict-markers", addopts)
         self.assertNotIn("--basetemp", addopts, "Relative --basetemp in addopts is forbidden (T-20261114-932985855)")
         self.assertTrue(pytest_opts.get("xfail_strict"))
-        self.assertEqual(pytest_opts.get("asyncio_default_fixture_loop_scope"), "function")
+        self.assertNotIn("asyncio_default_fixture_loop_scope", pytest_opts, "pytest-asyncio is not a dependency")
         norecurse = pytest_opts.get("norecursedirs", [])
-        self.assertIn(".pytest_temp", norecurse)
+        for expected in ("*.egg", ".*", "_darcs", "CVS", "node_modules", "{arch}", "venv", ".pytest_temp"):
+            self.assertIn(expected, norecurse)
 
     def test_gitignore_hygiene_and_privacy_defense(self):
         content = (REPO_ROOT / ".gitignore").read_text(encoding="utf-8")
@@ -251,10 +252,28 @@ class TestMetadataContract(unittest.TestCase):
         coc = (REPO_ROOT / "CODE_OF_CONDUCT.md").read_text(encoding="utf-8")
         self.assertIn("Contributor Covenant", coc)
         self.assertIn("## Deutsch", coc)
+        self.assertIn("kontakt@lukas-geiger-ai.de", coc)
 
         sec = (REPO_ROOT / "SECURITY.md").read_text(encoding="utf-8")
-        self.assertIn("48 hours", sec)
-        self.assertIn("48 Stunden", sec)
+        self.assertIn("kontakt@lukas-geiger-ai.de", sec)
+        for forbidden_sla in ("48 hours", "48 Stunden", "5 business days", "5 Werktagen", "48h SLA"):
+            self.assertNotIn(forbidden_sla, sec, f"SECURITY.md must not promise SLA: {forbidden_sla}")
+
+        dead = ("security@ellmos.ai", "security@open-bricks.org", "lukas@open-bricks.org", "support@lukasgeiger.com")
+        check_files = list(required) + [p.name for p in sorted(REPO_ROOT.glob("README*.md"))]
+        for rel in check_files:
+            text = (REPO_ROOT / rel).read_text(encoding="utf-8")
+            for address in dead:
+                self.assertNotIn(address, text, f"{rel} still advertises {address}")
+
+        llms_text = (REPO_ROOT / "llms.txt").read_text(encoding="utf-8")
+        self.assertNotIn("48h SLA", llms_text)
+        self.assertNotIn("tests verified", llms_text)
+
+        for readme_path in sorted(REPO_ROOT.glob("README*.md")):
+            rtext = readme_path.read_text(encoding="utf-8")
+            self.assertNotIn("img.shields.io/badge/Pytest-", rtext, f"{readme_path.name} has hardcoded Pytest badge")
+            self.assertNotIn("OpenClaw", rtext, f"{readme_path.name} still contains third-party OpenClaw comparison")
 
         skill = (REPO_ROOT / "SKILL.md").read_text(encoding="utf-8")
         self.assertIn("rinnsal 0.1.0", skill)

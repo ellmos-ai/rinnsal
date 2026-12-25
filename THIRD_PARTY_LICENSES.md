@@ -3,8 +3,8 @@
 **Repository:** `ellmos-ai/rinnsal`  
 **Package:** `rinnsal`  
 **Primary License:** [MIT License](LICENSE) (Lukas Geiger)  
-**Audit Date:** 2026-11-23
-**Audit Status:** PASSED (Zero External Runtime Dependencies)
+**Audit Date:** 2026-12-25
+**Dependency Status:** Zero External Runtime Dependencies (`dependencies` empty; Python standard library only)
 
 ---
 
@@ -40,7 +40,7 @@ Full PSF-2.0 text: https://docs.python.org/3/license.html
 
 | Extension | Canonical Repository | License | Integration Type |
 |---|---|---|---|
-| `taskplan` | [ellmos-ai/task-master](https://github.com/ellmos-ai/task-master) | MIT | Optional seam (`rinnsal.tasks.client`). If present in the environment, Rinnsal delegates to canonical `taskplan`; if absent, Rinnsal falls back transparently to bundled frozen primitives (`rinnsal/tasks/_bundled.py`) preserving zero-dependency behavior. |
+| `taskplan` | [open201miles/task-master](https://github.com/open201miles/task-master) | MIT | Optional seam (`rinnsal.tasks.client`). If present in the environment, Rinnsal delegates to canonical `taskplan`; if absent, Rinnsal falls back transparently to bundled frozen primitives (`rinnsal/tasks/_bundled.py`) preserving zero-dependency behavior. |
 
 ---
 

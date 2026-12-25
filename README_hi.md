@@ -9,7 +9,6 @@
 > छोटी धारा — LLM एजेंटों के लिए हल्का, स्थानीय-प्रथम आधारभूत ढाँचा, [ellmos-ai](https://github.com/ellmos-ai) की ओर से।
 
 [![CI मैट्रिक्स और स्वच्छता](https://github.com/ellmos-ai/rinnsal/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/ellmos-ai/rinnsal/actions/workflows/tests.yml)
-[![Pytest: 125 पास](https://img.shields.io/badge/Pytest-125%20passed-success)](tests/)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue)](pyproject.toml)
 [![निर्भरताएँ: 0 (केवल मानक लाइब्रेरी)](https://img.shields.io/badge/Dependencies-0%20(stdlib%20only)-blue)](#features)
 [![लाइसेंस: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
@@ -85,7 +84,6 @@ sequenceDiagram
     Agent->>Conn: send_message(channel="dev", "Task #42 completed")
     Conn-->>Agent: delivery receipt (OK)
 ```
-
 
 <a id="features"></a>
 ## सुविधाएँ
@@ -281,25 +279,12 @@ Rinnsal ellmos अवसंरचना परिवार का हिस्�
 
 | परियोजना | भूमिका |
 |---|---|
-| [USMC](https://github.com/ellmos-ai/usmc) | साझा SQLite मेमोरी का मूल घटक -- वह परत जिससे Rinnsal का मेमोरी मॉड्यूल विकसित हुआ |
-| [TaskMaster (`taskplan`)](https://github.com/ellmos-ai/task-master) | Rinnsal से निकाली गई कार्य प्रणाली; इसे इंस्टॉल करने से वही डेटाबेस उपयोग करते हुए अगले कार्य का डिटर्मिनिस्टिक चयन मिलता है |
+| [USMC](https://github.com/open201miles/usmc) | साझा SQLite मेमोरी का मूल घटक -- वह परत जिससे Rinnsal का मेमोरी मॉड्यूल विकसित हुआ |
+| [TaskMaster (`taskplan`)](https://github.com/open201miles/task-master) | Rinnsal से निकाली गई कार्य प्रणाली; इसे इंस्टॉल करने से वही डेटाबेस उपयोग करते हुए अगले कार्य का डिटर्मिनिस्टिक चयन मिलता है |
 | **Rinnsal** | मेमोरी + कार्य + कनेक्टर + संक्षिप्त श्रृंखला स्वचालन |
-| [COMA](https://github.com/ellmos-ai/coma) | स्थानीय फ़ाइल-आधारित कार्य समन्वय और एजेंट प्रक्रियाओं का प्रारंभ/स्थिति; यह Rinnsal की SQLite कार्य-प्राथमिकताओं, स्वामित्व और अगला कार्य चुनने की सुविधा का पूरक है |
-| [MarbleRun / llmauto](https://github.com/ellmos-ai/MarbleRun) | समर्पित स्वायत्त श्रृंखला रनर -- Rinnsal का स्वचालन मॉड्यूल इसी से निकला है |
+| [COMA](https://github.com/open201miles/coma) | स्थानीय फ़ाइल-आधारित कार्य समन्वय और एजेंट प्रक्रियाओं का प्रारंभ/स्थिति; यह Rinnsal की SQLite कार्य-प्राथमिकताओं, स्वामित्व और अगला कार्य चुनने की सुविधा का पूरक है |
+| [MarbleRun / llmauto](https://github.com/open201miles/marblerun) | समर्पित स्वायत्त श्रृंखला रनर -- Rinnsal का स्वचालन मॉड्यूल इसी से निकला है |
 | [BACH](https://github.com/ellmos-ai/bach) | LLM एजेंटों के लिए पूर्ण, टेक्स्ट-आधारित ऑपरेटिंग सिस्टम -- Rinnsal इसी से निकाला गया है |
-
-Rinnsal पूर्ण सहायक उत्पाद की तुलना में किसी दूसरे ऐप में जोड़ी जा सकने वाली अवसंरचना परत के अधिक निकट है। संदर्भ के लिए, [OpenClaw](https://github.com/openclaw/openclaw) से इसका अंतर यह है:
-
-| | **Rinnsal** | **OpenClaw** |
-|---|---|---|
-| **केंद्रबिंदु** | न्यूनतम अवसंरचना परत: मेमोरी, कनेक्टर, स्वचालन | पूर्ण AI सहायक: मैसेंजर, नेटिव ऐप, आवाज़, कौशल बाज़ार |
-| **दृष्टिकोण** | आधारभूत घटक देना और बाकी काम LLM पर छोड़ना | समुदाय द्वारा विकसित विस्तारों वाला सर्व-समावेशी तंत्र |
-| **मेमोरी** | संरचित SQLite (तथ्य, सीख, कार्यशील मेमोरी, सत्र) | सत्र/कार्यस्थान पर केंद्रित सहायक संदर्भ |
-| **कनेक्टर** | Telegram, Discord, Home Assistant (एक ही अमूर्त ढाँचा, विस्तार जारी) | अनेक प्लेटफ़ॉर्मों का व्यापक समर्थन |
-| **निर्भरताएँ** | शून्य: केवल Python मानक लाइब्रेरी | Node.js और npm तंत्र |
-| **लाइसेंस** | MIT | MIT |
-
-**संक्षेप में:** Rinnsal और OpenClaw कनेक्टर-गेटवे का साझा ढाँचा अपनाते हैं, लेकिन जटिलता के बारे में उनके रास्ते उलटे हैं। Rinnsal शून्य निर्भरताओं और संरचित मेमोरी के साथ न्यूनतम रहता है; OpenClaw सहायक ऐपों का बड़ा तंत्र है।
 
 <a id="search-phrases"></a>
 ## खोज वाक्यांश

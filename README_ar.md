@@ -9,7 +9,6 @@
 > الجَدْوَل الصغير — بنية تحتية خفيفة ومحلية أولًا لوكلاء LLM، من [ellmos-ai](https://github.com/ellmos-ai).
 
 [![مصفوفة CI والنظافة](https://github.com/ellmos-ai/rinnsal/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/ellmos-ai/rinnsal/actions/workflows/tests.yml)
-[![Pytest: اجتاز 125 اختبارًا](https://img.shields.io/badge/Pytest-125%20passed-success)](tests/)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue)](pyproject.toml)
 [![التبعيات: 0 (المكتبة القياسية فقط)](https://img.shields.io/badge/Dependencies-0%20(stdlib%20only)-blue)](#features)
 [![الترخيص: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
@@ -85,7 +84,6 @@ sequenceDiagram
     Agent->>Conn: send_message(channel="dev", "Task #42 completed")
     Conn-->>Agent: delivery receipt (OK)
 ```
-
 
 <a id="features"></a>
 ## الميزات
@@ -281,25 +279,12 @@ Event Bus:             Decoupling layer between components
 
 | المشروع | الدور |
 |---|---|
-| [USMC](https://github.com/ellmos-ai/usmc) | مكوّن أساسي لذاكرة SQLite مشتركة -- الطبقة التي نشأت منها وحدة الذاكرة في Rinnsal |
-| [TaskMaster (`taskplan`)](https://github.com/ellmos-ai/task-master) | نظام المهام المستخرج من Rinnsal؛ ثبّته لتحصل، باستخدام قاعدة البيانات نفسها، على اختيار حتمي للمهمة التالية |
+| [USMC](https://github.com/open201miles/usmc) | مكوّن أساسي لذاكرة SQLite مشتركة -- الطبقة التي نشأت منها وحدة الذاكرة في Rinnsal |
+| [TaskMaster (`taskplan`)](https://github.com/open201miles/task-master) | نظام المهام المستخرج من Rinnsal؛ ثبّته لتحصل، باستخدام قاعدة البيانات نفسها، على اختيار حتمي للمهمة التالية |
 | **Rinnsal** | ذاكرة + مهام + موصلات + أتمتة سلاسل مدمجة |
-| [COMA](https://github.com/ellmos-ai/coma) | تنسيق محلي للمهام قائم على الملفات وبدء عمليات الوكلاء ومعرفة حالتها، مكمّلًا أولويات مهام SQLite في Rinnsal وملكيّتها واختيار المهمة التالية |
-| [MarbleRun / llmauto](https://github.com/ellmos-ai/MarbleRun) | مشغّل مخصص لسلاسل مستقلة -- وحدة الأتمتة في Rinnsal مشتقة منه |
+| [COMA](https://github.com/open201miles/coma) | تنسيق محلي للمهام قائم على الملفات وبدء عمليات الوكلاء ومعرفة حالتها، مكمّلًا أولويات مهام SQLite في Rinnsal وملكيّتها واختيار المهمة التالية |
+| [MarbleRun / llmauto](https://github.com/open201miles/marblerun) | مشغّل مخصص لسلاسل مستقلة -- وحدة الأتمتة في Rinnsal مشتقة منه |
 | [BACH](https://github.com/ellmos-ai/bach) | نظام تشغيل نصي كامل لوكلاء LLM -- استُخرج Rinnsal منه |
-
-Rinnsal أقرب إلى طبقة بنية تحتية قابلة للتضمين منه إلى منتج مساعد كامل. وللتوضيح، إليك الفرق بينه وبين [OpenClaw](https://github.com/openclaw/openclaw):
-
-| | **Rinnsal** | **OpenClaw** |
-|---|---|---|
-| **التركيز** | طبقة بنية تحتية بسيطة: الذاكرة والموصلات والأتمتة | مساعد ذكاء اصطناعي كامل: برامج مراسلة وتطبيقات أصلية وصوت وسوق للمهارات |
-| **الفلسفة** | توفير مكوّنات أساسية وترك الباقي لـ LLM | منظومة متكاملة مع إضافات تطورها المجموعة |
-| **الذاكرة** | SQLite منظمة (حقائق ودروس وذاكرة عمل وجلسات) | سياق مساعد يتمحور حول الجلسات ومساحة العمل |
-| **الموصلات** | Telegram وDiscord وHome Assistant (نمط التجريد نفسه، والتغطية تتوسع) | تغطية واسعة للمنصات |
-| **التبعيات** | صفر: مكتبة Python القياسية فقط | منظومة Node.js وnpm |
-| **الترخيص** | MIT | MIT |
-
-**باختصار:** يشترك Rinnsal وOpenClaw في نمط بوابة الموصلات، لكنهما يتبعان نهجين متعاكسين للتعقيد. يحافظ Rinnsal على بساطته مع انعدام التبعيات وذاكرة منظمة؛ أما OpenClaw فهو منظومة كبيرة للمساعدين.
 
 <a id="search-phrases"></a>
 ## عبارات البحث

@@ -9,7 +9,6 @@ Dies sind die verfügbaren Sprachfassungen der README-Dokumentation. Der Überse
 > Das Rinnsal — leichtgewichtige, local-first LLM-Agent-Infrastruktur von [ellmos-ai](https://github.com/ellmos-ai).
 
 [![CI Matrix & Hygiene](https://github.com/ellmos-ai/rinnsal/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/ellmos-ai/rinnsal/actions/workflows/tests.yml)
-[![Pytest 125 passed](https://img.shields.io/badge/Pytest-125%20passed-success)](tests/)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue)](pyproject.toml)
 [![Abhängigkeiten: 0 (stdlib only)](https://img.shields.io/badge/Abh%C3%A4ngigkeiten-0%20(stdlib%20only)-blue)](#features)
 [![Lizenz: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
@@ -83,7 +82,6 @@ sequenceDiagram
     Agent->>Conn: send_message(channel="dev", "Task #42 abgeschlossen")
     Conn-->>Agent: Sende-Bestaetigung (OK)
 ```
-
 
 ## Features
 
@@ -275,25 +273,12 @@ Rinnsal gehört zur ellmos-Infrastrukturfamilie:
 
 | Projekt | Rolle |
 |---|---|
-| [USMC](https://github.com/ellmos-ai/usmc) | Gemeinsame SQLite-Memory-Primitive -- die Schicht, aus der Rinnsals Memory-Modul hervorging |
-| [TaskMaster (`taskplan`)](https://github.com/ellmos-ai/task-master) | Das aus Rinnsal extrahierte Task-System; installiert man es, kommt deterministische Auswahl der nächsten Aufgabe auf derselben Datenbank hinzu |
+| [USMC](https://github.com/open201miles/usmc) | Gemeinsame SQLite-Memory-Primitive -- die Schicht, aus der Rinnsals Memory-Modul hervorging |
+| [TaskMaster (`taskplan`)](https://github.com/open201miles/task-master) | Das aus Rinnsal extrahierte Task-System; installiert man es, kommt deterministische Auswahl der nächsten Aufgabe auf derselben Datenbank hinzu |
 | **Rinnsal** | Memory + Tasks + Connectors + kompakte Kettenautomatisierung |
-| [COMA](https://github.com/ellmos-ai/coma) | Dateibasierte lokale Jobkoordination sowie Start und Status von Agentenprozessen; ergänzend zu Rinnsals SQLite-Aufgabenprioritäten, Zuständigkeit und Auswahl der nächsten Aufgabe |
-| [MarbleRun / llmauto](https://github.com/ellmos-ai/MarbleRun) | Dedizierter autonomer Chain-Runner -- Rinnsals Automatisierungsmodul stammt daher |
+| [COMA](https://github.com/open201miles/coma) | Dateibasierte lokale Jobkoordination sowie Start und Status von Agentenprozessen; ergänzend zu Rinnsals SQLite-Aufgabenprioritäten, Zuständigkeit und Auswahl der nächsten Aufgabe |
+| [MarbleRun / llmauto](https://github.com/open201miles/marblerun) | Dedizierter autonomer Chain-Runner -- Rinnsals Automatisierungsmodul stammt daher |
 | [BACH](https://github.com/ellmos-ai/bach) | Vollständiges textbasiertes Betriebssystem für LLM-Agenten -- Rinnsal wurde daraus extrahiert |
-
-Rinnsal ist eher eine einbettbare Infrastrukturschicht als ein vollständiges Assistenzprodukt. Zur Orientierung der Unterschied zu [OpenClaw](https://github.com/openclaw/openclaw):
-
-| | **Rinnsal** | **OpenClaw** |
-|---|---|---|
-| **Fokus** | Minimale Infrastrukturschicht: Memory, Connectors, Automation | Vollständiger KI-Assistent: Messenger, native Apps, Voice, Skill-Marktplatz |
-| **Philosophie** | Bausteine liefern, die Agentenlogik bleibt beim LLM | All-in-one-Ökosystem mit Community-Erweiterungen |
-| **Memory** | Strukturiertes SQLite (Fakten, Lessons, Arbeitsspeicher, Sessions) | Assistant-Kontext rund um Sessions und Workspaces |
-| **Connectors** | Telegram, Discord, Home Assistant (gleiches Abstraktionsmuster, wachsend) | Breite Plattformabdeckung |
-| **Abhängigkeiten** | Null: reine Python-Stdlib | Node.js und npm-Ökosystem |
-| **Lizenz** | MIT | MIT |
-
-**Kurzfassung:** Rinnsal und OpenClaw teilen dasselbe Connector-Gateway-Muster, verfolgen aber entgegengesetzte Ansätze bei der Komplexität. Rinnsal bleibt minimal mit null Abhängigkeiten und strukturiertem Speicher; OpenClaw ist ein großes Assistenz-Ökosystem.
 
 ## Suchphrasen
 
