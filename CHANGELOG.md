@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+### Repository Hygiene, CI/Packaging Hardening, P-022 & Contract Tests (2026-11-23, updated 2026-12-25)
+
+- **PEP 621 / Pytest Hardening (`pyproject.toml`)**: Added `[project.optional-dependencies].dev`, `Contributing` / `Security` / `Code of Conduct` URLs under `[project.urls]`, `--strict-markers`, and `xfail_strict = true` (without `asyncio_default_fixture_loop_scope`, since `pytest-asyncio` is not a dependency, and without relative `--basetemp`). `norecursedirs` repeats the pytest defaults (`*.egg`, `.*`, `_darcs`, `build`, `CVS`, `dist`, `node_modules`, `venv`, `{arch}`) alongside `.pytest_temp*` and `_after-care`. Version `0.1.0` unchanged.
+- **CI & Automation Hygiene (`.github/`)**: Added `python -m pip check` and `python -m pip install --no-build-isolation --dry-run .` to `.github/workflows/tests.yml`; added `.github/dependabot.yml` (`github-actions` + `pip`) and bilingual `.github/ISSUE_TEMPLATE/{config.yml,bug_report.md,feature_request.md}`.
+- **`.gitignore` & Packaging (`MANIFEST.in`)**: Added `.pytest_temp/`, `.pytest_tmp*/`, SQLite WAL/SHM journals, and internal control/marketing file guards; included governance and P-022 files in `MANIFEST.in`.
+- **Governance & LLM Entrypoints**: Added bilingual `CODE_OF_CONDUCT.md`, `SECURITY.md`, expanded `CONTRIBUTING.md`, added product `SKILL.md` (with accurate `argparse` exit code `2` and `stdout`/`stderr` error notes) and `llm.txt`, updated `llms.txt`, `THIRD_PARTY_LICENSES.md`, `README.md`, and `README_de.md`. Private security and conduct reports use `kontakt@lukas-geiger-ai.de` (GitHub Private Vulnerability Reporting is documented as currently disabled, with no promised response SLA).
+- **Public Claims Cleanup (2026-12-25)**: Removed hardcoded Pytest count badges, third-party `OpenClaw` comparison tables across all 11 README files, the hardcoded test count in `llms.txt`, and the hand-set `Audit Status: PASSED` label in `THIRD_PARTY_LICENSES.md`. Merged `master` (`open201miles` links and pytest default exclusions).
+- **Contract Tests (`tests/test_metadata.py`)**: Added contract tests covering pytest/PEP 621 invariants, `.gitignore` hygiene, Dependabot/issue templates, governance/P-022 files, verified contact & public-claims guardrails, `MANIFEST.in` parity, and `README`/`llms.txt`/`tests.yml` links.
+
 - Added complete Bengali and Portuguese READMEs, reciprocal navigation across all eleven documentation languages, LLM-index discovery and source-distribution inclusion (2026-11-03).
 
 - Added the complete Arabic README, reciprocal navigation across nine documentation languages, LLM-index discovery and source-distribution inclusion (2026-11-03).

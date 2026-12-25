@@ -3,8 +3,8 @@
 **Repository:** `ellmos-ai/rinnsal`  
 **Package:** `rinnsal`  
 **Primary License:** [MIT License](LICENSE) (Lukas Geiger)  
-**Audit Date:** 2026-09-19  
-**Audit Status:** PASSED (Zero External Runtime Dependencies)
+**Audit Date:** 2026-12-25
+**Dependency Status:** Zero External Runtime Dependencies (`dependencies` empty; Python standard library only)
 
 ---
 

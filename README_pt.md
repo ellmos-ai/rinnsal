@@ -9,7 +9,6 @@ Estes são os idiomas disponíveis para a documentação README. A cobertura de 
 > O regato — infraestrutura leve para agentes LLM, com prioridade ao funcionamento local, por [ellmos-ai](https://github.com/ellmos-ai).
 
 [![Matriz de CI e higiene](https://github.com/ellmos-ai/rinnsal/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/ellmos-ai/rinnsal/actions/workflows/tests.yml)
-[![Pytest: 119 aprovados](https://img.shields.io/badge/Pytest-119%20passed-success)](tests/)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue)](pyproject.toml)
 [![Dependências: 0 (somente biblioteca padrão)](https://img.shields.io/badge/Dependencies-0%20(stdlib%20only)-blue)](#features)
 [![Licença: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
@@ -85,7 +84,6 @@ sequenceDiagram
     Agent->>Conn: send_message(channel="dev", "Task #42 completed")
     Conn-->>Agent: delivery receipt (OK)
 ```
-
 
 <a id="features"></a>
 ## Recursos
@@ -287,19 +285,6 @@ O Rinnsal faz parte da família de infraestrutura ellmos:
 | [COMA](https://github.com/open201miles/coma) | Coordenação local de trabalhos baseada em arquivos e inicialização/status de processos de agentes, complementando as prioridades, a atribuição e a seleção da próxima tarefa em SQLite no Rinnsal |
 | [MarbleRun / llmauto](https://github.com/open201miles/marblerun) | Executor dedicado de cadeias autônomas -- o módulo de automação do Rinnsal deriva dele |
 | [BACH](https://github.com/ellmos-ai/bach) | Sistema operacional completo, baseado em texto, para agentes LLM -- o Rinnsal foi extraído dele |
-
-O Rinnsal está mais próximo de uma camada de infraestrutura incorporável do que de um produto completo de assistente. Para orientação, veja a diferença em relação ao [OpenClaw](https://github.com/openclaw/openclaw):
-
-| | **Rinnsal** | **OpenClaw** |
-|---|---|---|
-| **Foco** | Camada mínima de infraestrutura: memória, conectores, automação | Assistente de IA completo: mensageiros, aplicativos nativos, voz, mercado de habilidades |
-| **Filosofia** | Fornecer blocos básicos e deixar o LLM cuidar do restante | Ecossistema completo com extensões desenvolvidas pela comunidade |
-| **Memória** | SQLite estruturado (fatos, aprendizados, memória de trabalho, sessões) | Contexto de assistente organizado em torno de sessões e espaços de trabalho |
-| **Conectores** | Telegram, Discord, Home Assistant (mesmo padrão de abstração, em expansão) | Ampla cobertura de plataformas |
-| **Dependências** | Zero: somente a biblioteca padrão do Python | Ecossistema Node.js e npm |
-| **Licença** | MIT | MIT |
-
-**Em resumo:** Rinnsal e OpenClaw compartilham o padrão de gateway de conectores, mas adotam abordagens opostas à complexidade. O Rinnsal permanece mínimo, sem dependências e com memória estruturada; o OpenClaw é um grande ecossistema de assistente.
 
 <a id="search-phrases"></a>
 ## Termos de busca

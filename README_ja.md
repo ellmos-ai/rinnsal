@@ -11,7 +11,6 @@
 > しずくの流れのように軽量な、[ellmos-ai](https://github.com/ellmos-ai) によるローカルファーストの LLM エージェント基盤。
 
 [![CI マトリクスとリポジトリの衛生](https://github.com/ellmos-ai/rinnsal/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/ellmos-ai/rinnsal/actions/workflows/tests.yml)
-[![Pytest 119件成功](https://img.shields.io/badge/Pytest-119%20passed-success)](tests/)
 [![Python 3.10 以降](https://img.shields.io/badge/Python-3.10%2B-blue)](pyproject.toml)
 [![依存関係: 0（標準ライブラリのみ）](https://img.shields.io/badge/Dependencies-0%20(stdlib%20only)-blue)](#features)
 [![ライセンス: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
@@ -287,19 +286,6 @@ Rinnsal は ellmos インフラストラクチャファミリーに属します:
 | [COMA](https://github.com/open201miles/coma) | ローカルファイルベースのジョブ調整、およびエージェントプロセスの起動／状態管理。Rinnsal の SQLite タスク優先度、担当者、次タスク選択を補完 |
 | [MarbleRun / llmauto](https://github.com/open201miles/marblerun) | 自律エージェントの専用チェーンランナー -- Rinnsal の自動化モジュールはこれを基にしています |
 | [BACH](https://github.com/ellmos-ai/bach) | LLM エージェント向けの完全なテキストベース OS -- Rinnsal はここから切り出されました |
-
-Rinnsal は、完全なアシスタント製品というより、組み込み可能なインフラストラクチャレイヤーに近いものです。位置づけを示すため、[OpenClaw](https://github.com/openclaw/openclaw) との違いを以下に示します:
-
-| | **Rinnsal** | **OpenClaw** |
-|---|---|---|
-| **焦点** | 最小限のインフラレイヤー: メモリ、コネクター、自動化 | 完全な AI アシスタント: メッセンジャー、ネイティブアプリ、音声、スキルマーケットプレイス |
-| **理念** | 構成要素を提供し、残りは LLM に任せる | コミュニティ主導の拡張を備えたオールインワンのエコシステム |
-| **メモリ** | 構造化 SQLite（事実、教訓、作業メモリ、セッション） | セッション／ワークスペース中心のアシスタントコンテキスト |
-| **コネクター** | Telegram、Discord、Home Assistant（同じ抽象化パターンで、対応範囲を拡大中） | 幅広いプラットフォームをカバー |
-| **依存関係** | なし: Python 標準ライブラリのみ | Node.js と npm のエコシステム |
-| **ライセンス** | MIT | MIT |
-
-**要約:** Rinnsal と OpenClaw はコネクターゲートウェイのパターンを共有していますが、複雑さへの取り組み方は対照的です。Rinnsal は依存関係ゼロと構造化メモリを保つ最小構成です。OpenClaw は大規模なアシスタントエコシステムです。
 
 ## 検索フレーズ
 

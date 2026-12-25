@@ -77,5 +77,5 @@ Die Chain stoppt automatisch bei:
 ## Prompts
 
 Platzhalter in Prompts:
-- `{HOME}` → Windows-Home-Pfad (z.B. `C:\Users\Name`)
-- `{BASH_HOME}` → Bash-Home-Pfad (z.B. `/c/Users/Name`)
+- `{HOME}` → Windows-Home-Pfad (z.B. `C:\Users\<user>`)
+- `{BASH_HOME}` → Bash-Home-Pfad (z.B. `/c/Users/<user>`)

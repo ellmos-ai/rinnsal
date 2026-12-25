@@ -8,7 +8,6 @@
 > El goteo: infraestructura ligera de agentes LLM con prioridad local, de [ellmos-ai](https://github.com/ellmos-ai).
 
 [![Matriz de CI y control de calidad](https://github.com/ellmos-ai/rinnsal/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/ellmos-ai/rinnsal/actions/workflows/tests.yml)
-[![Pytest: 119 pruebas aprobadas](https://img.shields.io/badge/Pytest-119%20passed-success)](tests/)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue)](pyproject.toml)
 [![Dependencias: 0 (solo biblioteca estándar)](https://img.shields.io/badge/Dependencies-0%20(stdlib%20only)-blue)](#features)
 [![Licencia: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
@@ -64,7 +63,6 @@ graph TD
     R_AUTO --> BACH
 ```
 
-
 ### Secuencia de interacción del agente
 
 ```mermaid
@@ -88,7 +86,6 @@ sequenceDiagram
     Conn-->>Agent: delivery receipt (OK)
 ```
 
-
 <a id="features"></a>
 ## Funciones
 
@@ -109,7 +106,6 @@ CI ejecuta la batería básica de pruebas del paquete en Python 3.10, 3.11, 3.12
 pip install -e .
 ```
 
-
 <a id="quick-start"></a>
 ## Inicio rápido
 
@@ -127,7 +123,6 @@ print(api.context())   # Compact context for LLM prompts
 print(api.status())    # Statistics
 ```
 
-
 ### Tareas
 
 ```python
@@ -144,7 +139,6 @@ tasks.activate(1)      # Set to active
 tasks.done(1)          # Mark as done
 print(tasks.next_task())  # Next open task by priority
 ```
-
 
 ### Ollama (LLM local)
 
@@ -166,7 +160,6 @@ if ollama.health():
 print(ollama.available_models())  # List installed models
 ```
 
-
 ### Conectores
 
 ```python
@@ -178,7 +171,6 @@ tg.connect()
 tg.send_message("chat_id", "Hello from Rinnsal!")
 ```
 
-
 ### Automatización
 
 ```python
@@ -188,7 +180,6 @@ runner = ClaudeRunner(model="claude-sonnet-4-6")
 result = runner.run("Analyze the code in src/")
 print(result["output"])
 ```
-
 
 <a id="cli"></a>
 ## Interfaz de línea de comandos (CLI)
@@ -238,7 +229,6 @@ rinnsal connect send telegram ID "Text"  # Send message
 rinnsal pipe "Explain this code"         # Single LLM call
 ```
 
-
 ## Configuración
 
 Rinnsal busca la configuración en este orden:
@@ -253,7 +243,6 @@ export RINNSAL_TELEGRAM_TOKEN="123456:ABC-DEF..."
 export RINNSAL_DISCORD_TOKEN="..."
 export RINNSAL_HA_TOKEN="..."
 ```
-
 
 Archivo de configuración de ejemplo: `config/rinnsal.example.json`.
 
@@ -276,7 +265,6 @@ rinnsal/
 `-- shared/        # Config loader, event bus
 ```
 
-
 ### Integración de componentes
 
 ```text
@@ -284,7 +272,6 @@ Memory <-> Auto:       Chains read/write context from Memory (opt-in)
 Connectors <-> Auto:   Telegram notifications via Connector
 Event Bus:             Decoupling layer between components
 ```
-
 
 ## Posicionamiento
 
@@ -298,19 +285,6 @@ Rinnsal forma parte de la familia de infraestructura de ellmos:
 | [COMA](https://github.com/open201miles/coma) | Coordinación de trabajos basada en archivos locales e inicio y estado de procesos de agentes; complementa las prioridades, responsables y selección de la siguiente tarea de Rinnsal basadas en SQLite |
 | [MarbleRun / llmauto](https://github.com/open201miles/marblerun) | Ejecutor dedicado de cadenas autónomas; el módulo de automatización de Rinnsal deriva de él |
 | [BACH](https://github.com/ellmos-ai/bach) | Sistema operativo completo, basado en texto, para agentes LLM; Rinnsal se extrajo de él |
-
-Rinnsal se acerca más a una capa de infraestructura integrable que a un producto de asistente completo. Para orientarte, aquí tienes las diferencias con [OpenClaw](https://github.com/openclaw/openclaw):
-
-| | **Rinnsal** | **OpenClaw** |
-|---|---|---|
-| **Enfoque** | Capa de infraestructura mínima: memoria, conectores y automatización | Asistente de IA completo: mensajería, aplicaciones nativas, voz y catálogo de skills |
-| **Filosofía** | Proporcionar bloques de construcción y dejar que el LLM se encargue del resto | Ecosistema integral con extensiones impulsadas por la comunidad |
-| **Memoria** | SQLite estructurada (hechos, lecciones, memoria de trabajo y sesiones) | Contexto del asistente orientado a sesiones y espacios de trabajo |
-| **Conectores** | Telegram, Discord y Home Assistant (mismo patrón de abstracción, en expansión) | Amplia cobertura de plataformas |
-| **Dependencias** | Ninguna: solo la biblioteca estándar de Python | Ecosistema Node.js y npm |
-| **Licencia** | MIT | MIT |
-
-**En resumen:** Rinnsal y OpenClaw comparten el patrón de pasarela de conectores, pero adoptan enfoques opuestos respecto a la complejidad. Rinnsal mantiene un alcance mínimo, sin dependencias y con memoria estructurada; OpenClaw es un gran ecosistema de asistentes.
 
 ## Términos de búsqueda
 

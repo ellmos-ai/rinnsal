@@ -9,7 +9,6 @@ README নথির জন্য এগুলোই উপলভ্য ভাষ
 > ক্ষুদ্র ধারাপ্রবাহ — LLM এজেন্টের জন্য হালকা, স্থানীয়-প্রথম অবকাঠামো, [ellmos-ai](https://github.com/ellmos-ai)-এর পক্ষ থেকে।
 
 [![CI ম্যাট্রিক্স ও পরিচ্ছন্নতা](https://github.com/ellmos-ai/rinnsal/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/ellmos-ai/rinnsal/actions/workflows/tests.yml)
-[![Pytest: 119টি পাস](https://img.shields.io/badge/Pytest-119%20passed-success)](tests/)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue)](pyproject.toml)
 [![নির্ভরতা: 0 (শুধু মানক লাইব্রেরি)](https://img.shields.io/badge/Dependencies-0%20(stdlib%20only)-blue)](#features)
 [![লাইসেন্স: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
@@ -85,7 +84,6 @@ sequenceDiagram
     Agent->>Conn: send_message(channel="dev", "Task #42 completed")
     Conn-->>Agent: delivery receipt (OK)
 ```
-
 
 <a id="features"></a>
 ## বৈশিষ্ট্য
@@ -287,19 +285,6 @@ Rinnsal ellmos অবকাঠামো পরিবারের অংশ:
 | [COMA](https://github.com/open201miles/coma) | স্থানীয় ফাইল-ভিত্তিক কাজ সমন্বয় এবং এজেন্ট প্রক্রিয়া শুরু/অবস্থার ব্যবস্থা; এটি Rinnsal-এর SQLite কাজের অগ্রাধিকার, মালিকানা ও পরবর্তী কাজ নির্বাচনের পরিপূরক |
 | [MarbleRun / llmauto](https://github.com/open201miles/marblerun) | স্বায়ত্তশাসিত চেইন চালানোর জন্য নিবেদিত রানার -- Rinnsal-এর স্বয়ংক্রিয়করণ মডিউল এটি থেকে এসেছে |
 | [BACH](https://github.com/ellmos-ai/bach) | LLM এজেন্টের জন্য পূর্ণাঙ্গ টেক্সট-ভিত্তিক অপারেটিং সিস্টেম -- Rinnsal সেখান থেকে বের করা হয়েছে |
-
-Rinnsal পূর্ণাঙ্গ সহকারী পণ্যের চেয়ে অন্য অ্যাপে সংযোজনযোগ্য অবকাঠামো স্তরের কাছাকাছি। তুলনার জন্য, [OpenClaw](https://github.com/openclaw/openclaw)-এর সঙ্গে পার্থক্যটি হলো:
-
-| | **Rinnsal** | **OpenClaw** |
-|---|---|---|
-| **কেন্দ্রবিন্দু** | ন্যূনতম অবকাঠামো স্তর: মেমরি, কানেক্টর, স্বয়ংক্রিয়করণ | পূর্ণাঙ্গ AI সহকারী: মেসেঞ্জার, নেটিভ অ্যাপ, ভয়েস, স্কিল মার্কেটপ্লেস |
-| **দর্শন** | ভিত্তি-উপাদান সরবরাহ করা, বাকিটা LLM-কে করতে দেওয়া | কমিউনিটি-নির্ভর এক্সটেনশনসহ সর্বসমেত ইকোসিস্টেম |
-| **মেমরি** | কাঠামোবদ্ধ SQLite (তথ্য, শিক্ষা, কর্মরত মেমরি, সেশন) | সেশন/ওয়ার্কস্পেস-কেন্দ্রিক সহকারী প্রসঙ্গ |
-| **কানেক্টর** | Telegram, Discord, Home Assistant (একই বিমূর্ত ধাঁচ, বিস্তৃত হচ্ছে) | বহু প্ল্যাটফর্মে বিস্তৃত সমর্থন |
-| **নির্ভরতা** | শূন্য: শুধু Python-এর মানক লাইব্রেরি | Node.js ও npm ইকোসিস্টেম |
-| **লাইসেন্স** | MIT | MIT |
-
-**সংক্ষেপে:** Rinnsal ও OpenClaw একই ধরনের কানেক্টর গেটওয়ে ধাঁচ ভাগ করে, কিন্তু জটিলতা নিয়ে তাদের পদ্ধতি বিপরীত। Rinnsal শূন্য নির্ভরতা ও কাঠামোবদ্ধ মেমরিসহ ন্যূনতম থাকে; OpenClaw একটি বড় সহকারী ইকোসিস্টেম।
 
 <a id="search-phrases"></a>
 ## অনুসন্ধানের শব্দগুচ্ছ
